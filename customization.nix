@@ -123,7 +123,7 @@ in
             inherit system; # expose system to flake function
           };
 
-        perSystemOutput = map (system: f (mapAllArgsToSystem system)) allArgs.systems;
+        perSystemOutput = map (system: f (mapAllArgsToSystem system)) autoArgs.systems;
       in
 
       zipAttrsWith (

@@ -6,24 +6,25 @@
     inputs:
     inputs.vendor.callFlakeWith inputs { } (
       {
-        systems,
         system,
         vendor,
         nixpkgs,
         ...
       }:
-      let 
+      let
         vpkgs = vendor.pkgs;
         npkgs = nixpkgs.legacyPackages;
-      in 
+      in
       {
-        test = "test";
-        inherit systems;
+        test-slow = "wrong way to add static";
         inherit system; # TODO only throws if evaluated...
         packages.${system} = {
           cowsay = vpkgs.cowsay;
           default = npkgs.hello;
         };
       }
-    );
+    )
+    // {
+      test-fast = "right way to do static";
+    };
 }
