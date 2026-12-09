@@ -1,0 +1,36 @@
+{
+  "nodes": {
+    "callFlakeWith": {
+      "locked": {
+        "path": "../../",
+        "type": "path"
+      },
+      "original": {
+        "path": "../../",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796647013,
+        "narHash": "sha256-NZnz1eumyQawwGQRubd4+faBhKbbEE2kC+0CNvjYoag=",
+        "rev": "30f6a86ee02f1c2ed24823738c3d9e2921c28811",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1137873.30f6a86ee02f/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
+      }
+    },
+    "root": {
+      "inputs": {
+        "callFlakeWith": "callFlakeWith",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
