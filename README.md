@@ -11,6 +11,7 @@ A Flake that is __functor for dealing with system.
     inputs:
     inputs.callFlakeWith inputs       
     {
+      # optional. defaults to lib.systens.flakeExposed
       systems = [
         "x86_64-linux"
         "aarch64-darwin"
